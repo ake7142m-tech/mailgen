@@ -1,0 +1,6 @@
+{
+  "name": "MailGen — สร้างอีเมลอัตโนมัติ",
+  "description": "ระบบสร้างและจัดการรายการอีเมลอัตโนมัติบนอุปกรณ์ พร้อมรูปแบบชื่อที่เลือกได้ ระบบคัดลอก และส่งออกไฟล์ .TXT / .CSV",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
